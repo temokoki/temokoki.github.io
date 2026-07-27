@@ -1,6 +1,64 @@
 {
   "projects": [
     {
+      "id": "vr-billiards",
+      "thumbnail": "./vr-billiards/img1.webp",
+      "title": "VR Billiards",
+      "shortDescription": "Immersive physics-driven VR billiards",
+      "longDescription": "I built VR Billiards as a personal exploration into Meta’s Immersive Web SDK (IWSDK), recreating a realistic, physics-driven pool experience with custom cue controls and material-based haptics. The app features 3D spatial voice chat, synchronized VR avatars, and host-authoritative physics — powered by WebRTC P2P multiplayer via Trystero with zero central servers.",
+      "media": [
+        {
+          "type": "video",
+          "src": "./vr-billiards/video.mp4"
+        },
+        {
+          "type": "image",
+          "src": "./vr-billiards/img1.webp"
+        },
+        {
+          "type": "image",
+          "src": "./vr-billiards/img2.webp"
+        },
+        {
+          "type": "image",
+          "src": "./vr-billiards/img3.webp"
+        },
+        {
+          "type": "image",
+          "src": "./vr-billiards/img4.webp"
+        }
+      ],
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.viverse.com/zVusCRF"
+        }
+      ]
+    },
+    {
+      "id": "p2p-meet",
+      "thumbnail": "./p2p-meet/img1.webp",
+      "title": "P2P-Meet",
+      "shortDescription": "Secure peer-to-peer communication",
+      "longDescription": "I started experimenting with WebRTC by building simple 1-on-1 peer-to-peer connections. That exploration grew into P2P Meet: a fully functional multi-user video conferencing app — think Google Meet, but with zero central media servers powered by Trystero.<br><br>Every participant connects directly to every other participant. No relay, no middleman touching your video or audio, just true peer-to-peer, end-to-end encrypted communication with screen sharing and high-performance AI background effects powered by LongPipe.",
+      "media": [
+        {
+          "type": "image",
+          "src": "./p2p-meet/img1.webp"
+        }
+      ],
+      "links": [
+        {
+          "type": "website",
+          "url": "https://temokoki.github.io/P2P_Meet"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/temokoki/P2P_Meet"
+        }
+      ]
+    },
+    {
       "id": "wle-jolt",
       "thumbnail": "./wle-jolt/img1.webp",
       "title": "WLE-Jolt Physics",
