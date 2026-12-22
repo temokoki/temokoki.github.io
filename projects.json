@@ -1,6 +1,84 @@
 {
   "projects": [
     {
+      "id": "slap-xr",
+      "thumbnail": "./slap-xr/thumbnail.webp",
+      "title": "Slap XR",
+      "shortDescription": "Power Slap-Inspired XR Game",
+      "longDescription": "I built a Power Slap-inspired immersive XR experience featuring competitive P2P multiplayer, using Meta’s Immersive Web SDK (IWSDK) to recreate realistic physical interactions. The game features synchronized XR avatars, 3D spatial audio effects, voice chat, and WebRTC-based P2P multiplayer powered by Trystero, operating without centralized game servers.",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://www.youtube.com/watch?v=7SMh4jRbf3E"
+        },
+        {
+          "type": "image",
+          "src": "./slap-xr/img1.webp"
+        },
+        {
+          "type": "image",
+          "src": "./slap-xr/img2.webp"
+        },
+        {
+          "type": "image",
+          "src": "./slap-xr/img3.webp"
+        },
+        {
+          "type": "image",
+          "src": "./slap-xr/img4.webp"
+        },
+        {
+          "type": "image",
+          "src": "./slap-xr/img5.webp"
+        },
+        {
+          "type": "image",
+          "src": "./slap-xr/img6.webp"
+        }
+      ],
+      "links": [
+        {
+          "type": "website",
+          "url": "https://temokoki.github.io/slap-xr"
+        }
+      ]
+    },
+    {
+      "id": "mind-clash-xr",
+      "thumbnail": "./mind-clash-xr/thumbnail.webp",
+      "title": "Mind Clash XR",
+      "shortDescription": "Hands-First XR Brain Training Games",
+      "longDescription": "I built a 100% hands-first WebXR puzzle hub using Meta’s Immersive Web SDK (IWSDK) — designed for quick, seated brain-training sessions:<br>⭕ Hoop Sort (Strategic Planning) — Stack hoops by color across pegs<br>🪢 Rope Untangle (Satisfying Mechanics) — Drag nodes to uncross elastic lines<br>🔊 Audio Memory (Pattern Recall) — Repeat sequences on a spatial grid <br>🟩 Block Fill (Spatial Reasoning) — Trace a path without trapping yourself<br><br>Plus, challenge up to 4 friends in real-time P2P multiplayer powered by WebRTC (Trystero) — no dedicated game servers needed.",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://www.youtube.com/watch?v=FD1WJul91A0"
+        },
+        {
+          "type": "image",
+          "src": "./mind-clash-xr/img1.webp"
+        },
+        {
+          "type": "image",
+          "src": "./mind-clash-xr/img2.webp"
+        },
+        {
+          "type": "image",
+          "src": "./mind-clash-xr/img3.webp"
+        },
+        {
+          "type": "image",
+          "src": "./mind-clash-xr/img4.webp"
+        }
+      ],
+      "links": [
+        {
+          "type": "website",
+          "url": "https://temokoki.github.io/Mind-Clash-XR/"
+        }
+      ]
+    },
+    {
       "id": "vr-billiards",
       "thumbnail": "./vr-billiards/img1.webp",
       "title": "VR Billiards",
