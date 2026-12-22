@@ -4,57 +4,123 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Interactive apps & games developer portfolio showcasing Web3, blockchain, multiplayer, and immersive demos by Temo Kokiashvili." />
+  <meta name="description"
+    content="Interactive apps & games developer portfolio showcasing Web3, blockchain, multiplayer, and immersive demos by Temo Kokiashvili." />
   <meta name="author" content="Temo Kokiashvili" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Temo Kokiashvili — Portfolio" />
-  <meta property="og:description" content="Interactive apps & games developer portfolio showcasing Web3, blockchain, multiplayer, and immersive demos by Temo Kokiashvili." />
+  <meta property="og:description"
+    content="Interactive apps & games developer portfolio showcasing Web3, blockchain, multiplayer, and immersive demos by Temo Kokiashvili." />
   <meta property="og:url" content="https://temokoki.github.io/" />
   <meta property="og:image" content="https://temokoki.github.io/thumbnail.webp" />
   <meta property="og:image:alt" content="Temo Kokiashvili portfolio preview" />
   <title>Temo Kokiashvili — Portfolio</title>
   <link rel="icon" type="image/png" href="/favicon.png" sizes="48x48" />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <img class="site-header__photo" src="/photo.webp" alt="Temo Kokiashvili" width="112" height="112"
-        fetchpriority="high" />
-      <div class="site-header__text">
-        <h1 class="site-title">Temo Kokiashvili</h1>
-        <p class="site-tagline">
-          Interactive apps &amp; games developer
-        </p>
+  <div class="site-shell">
+    <header id="top" class="hero-section">
+      <div class="hero-arena" id="hero-arena">
+        <canvas id="space-game-canvas" class="hero-arena__canvas" aria-hidden="true"></canvas>
+
+        <div class="hero-hud" aria-label="Hero mini-game status">
+          <div class="hero-hud__chip">
+            <span class="hero-hud__label">SCORE</span>
+            <span id="hud-score" class="hero-hud__value">000</span>
+          </div>
+          <div class="hero-hud__chip hero-hud__chip--violet">
+            <span class="hero-hud__label">ASTEROIDS</span>
+            <span id="hud-rocks" class="hero-hud__value">0</span>
+          </div>
+          <div class="hero-hud__chip" id="hud-status-wrap">
+            <span id="hud-status-dot" class="hero-hud__dot is-autopilot"></span>
+            <span id="hud-status" class="hero-hud__status is-autopilot">AUTOPILOT</span>
+          </div>
+          <button type="button" id="btn-sound-toggle" class="hero-hud__chip hero-hud__btn" aria-pressed="true"
+            title="Toggle music and sound effects (smoothly fades out when cursor leaves arena)">
+            <span id="sound-icon" class="hero-hud__icon"></span>
+            <span id="sound-label">AUDIO: AUTO-MUTE</span>
+          </button>
+          <button type="button" id="btn-touch-play" class="hero-hud__chip hero-hud__btn hero-hud__btn--play" hidden
+            aria-pressed="false">PLAY</button>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-identity">
+            <div class="hero-avatar">
+              <img class="hero-avatar__img" src="./photo.webp" alt="Temo Kokiashvili" width="116" height="116"
+                fetchpriority="high" />
+            </div>
+            <div class="hero-identity__text">
+              <h1 class="site-title">Temo Kokiashvili</h1>
+              <p class="site-tagline">Interactive App &amp; Game Developer</p>
+            </div>
+          </div>
+
+          <p class="hero-summary">
+            Senior Software Engineer, 15+ years building interactive apps,<br>XR experiences, distributed systems &
+            real-time multiplayer games.
+          </p>
+
+          <!-- <div class="hero-skills" aria-label="Specialties">
+            <span class="skill-pill">Unity &amp; WebGL</span>
+            <span class="skill-pill">WebXR &amp; IWSDK</span>
+            <span class="skill-pill">Real-time Systems</span>
+          </div> -->
+
+          <div class="hero-actions">
+            <a href="#gallery" class="hero-btn hero-btn--primary">Explore Projects</a>
+            <a href="https://www.linkedin.com/in/temo-koki/" target="_blank" rel="noopener noreferrer"
+              class="hero-btn hero-btn--secondary">LinkedIn ↗</a>
+          </div>
+        </div>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <main id="gallery" class="gallery">
-    <p class="gallery__loading" id="gallery-loading">Loading projects…</p>
-    <p class="gallery__error hidden" id="gallery-error" role="alert"></p>
-    <div class="gallery__grid" id="gallery-grid" hidden></div>
-  </main>
+    <main id="gallery" class="gallery">
+      <div class="gallery-toolbar">
+        <div class="gallery-filters" id="gallery-filters" role="tablist" aria-label="Filter projects by category"></div>
+        <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
+      </div>
 
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Temo Kokiashvili</p>
-  </footer>
+      <p class="gallery__loading" id="gallery-loading">Loading projects…</p>
+      <p class="gallery__error hidden" id="gallery-error" role="alert"></p>
+      <div class="gallery__grid" id="gallery-grid" hidden></div>
+    </main>
 
-  <div class="modal-overlay hidden" id="modal-overlay" data-state="closed">
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Temo Kokiashvili</p>
+      <div class="site-footer__links">
+        <a href="https://www.linkedin.com/in/temo-koki/" target="_blank" rel="noopener noreferrer"
+          class="site-footer__link">LinkedIn</a>
+        <a href="https://github.com/temokoki?tab=repositories" target="_blank" rel="noopener noreferrer"
+          class="site-footer__link">GitHub</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-overlay hidden" id="modal-overlay" data-state="closed" role="dialog" aria-modal="true"
+    aria-labelledby="modal-title">
     <div class="modal" id="modal">
-      <button type="button" class="modal__close" id="modal-close">×</button>
+      <button type="button" class="modal__close" id="modal-close" aria-label="Close project details">×</button>
       <div class="modal__scroller">
         <div id="modal-lightbox" class="modal-lightbox" hidden></div>
+
         <h2 class="modal__title" id="modal-title"></h2>
         <div class="modal__description" id="modal-description"></div>
+
         <section class="modal__section modal__section--contribution" id="modal-contribution" hidden>
-          <h3 class="modal__section-title" id="modal-role-heading">
-            My contribution
-          </h3>
+          <h3 class="modal__section-title" id="modal-role-heading">My contribution</h3>
           <div class="modal__body modal__body--role" id="modal-role"></div>
         </section>
+
         <section class="modal__section modal__section--links" id="modal-links" hidden>
           <ul class="modal__links-list" id="modal-links-list"></ul>
         </section>

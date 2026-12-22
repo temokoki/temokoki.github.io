@@ -2,6 +2,8 @@
   "projects": [
     {
       "id": "slap-xr",
+      "category": "XR / VR",
+      "tags": ["Meta IWSDK", "WebRTC P2P", "Spatial Audio", "Trystero"],
       "thumbnail": "./slap-xr/thumbnail.webp",
       "title": "Slap XR",
       "shortDescription": "Power Slap-Inspired XR Game",
@@ -45,10 +47,12 @@
     },
     {
       "id": "mind-clash-xr",
+      "category": "XR / VR",
+      "tags": ["WebXR", "Hand Tracking", "Trystero P2P"],
       "thumbnail": "./mind-clash-xr/thumbnail.webp",
       "title": "Mind Clash XR",
       "shortDescription": "Hands-First XR Brain Training Games",
-      "longDescription": "I built a 100% hands-first WebXR puzzle hub using Meta’s Immersive Web SDK (IWSDK) — designed for quick, seated brain-training sessions:<br>⭕ Hoop Sort (Strategic Planning) — Stack hoops by color across pegs<br>🪢 Rope Untangle (Satisfying Mechanics) — Drag nodes to uncross elastic lines<br>🔊 Audio Memory (Pattern Recall) — Repeat sequences on a spatial grid <br>🟩 Block Fill (Spatial Reasoning) — Trace a path without trapping yourself<br><br>Plus, challenge up to 4 friends in real-time P2P multiplayer powered by WebRTC (Trystero) — no dedicated game servers needed.",
+      "longDescription": "I built a 100% hands-first WebXR puzzle hub using Meta’s Immersive Web SDK (IWSDK) — designed for quick, seated brain-training sessions:<br>⭕ Hoop Sort (Strategic Planning) — Stack hoops by color across pegs<br>🪢 Rope Untangle (Satisfying Mechanics) — Drag nodes to uncross elastic lines<br>🔊 Audio Memory (Pattern Recall) — Repeat sequences on a spatial grid <br>🟩 Block Fill (Spatial Reasoning) — Trace a path without trapping yourself<br><br>Challenge up to 4 friends in real-time P2P multiplayer powered by Trystero — no dedicated servers needed.",
       "media": [
         {
           "type": "video",
@@ -80,6 +84,8 @@
     },
     {
       "id": "vr-billiards",
+      "category": "XR / VR",
+      "tags": ["Meta IWSDK", "VR Physics", "Spatial Voice"],
       "thumbnail": "./vr-billiards/img1.webp",
       "title": "VR Billiards",
       "shortDescription": "Immersive physics-driven VR billiards",
@@ -115,6 +121,8 @@
     },
     {
       "id": "p2p-meet",
+      "category": "3D & Real-Time",
+      "tags": ["WebRTC", "Trystero P2P", "AI Background FX"],
       "thumbnail": "./p2p-meet/img1.webp",
       "title": "P2P-Meet",
       "shortDescription": "Secure peer-to-peer communication",
@@ -138,6 +146,8 @@
     },
     {
       "id": "wle-jolt",
+      "category": "3D & Real-Time",
+      "tags": ["Wonderland Engine", "Jolt Physics", "WebAssembly"],
       "thumbnail": "./wle-jolt/img1.webp",
       "title": "WLE-Jolt Physics",
       "shortDescription": "Multithreaded Jolt physics for WLE",
@@ -173,6 +183,8 @@
     },
     {
       "id": "cmhunt",
+      "category": "Web3",
+      "tags": ["Internet Computer", "On-Chain", "Multiplayer"],
       "thumbnail": "./cmhunt/img1.webp",
       "title": "CMHunt",
       "shortDescription": "Web3 real-time multiplayer P2E game",
@@ -220,6 +232,8 @@
     },
     {
       "id": "dgself",
+      "category": "Web3",
+      "tags": ["Internet Computer", "3D Avatars", "Canister Smart Contracts"],
       "thumbnail": "./dgself/img1.webp",
       "title": "DGSelf",
       "shortDescription": "Web3 interoperable 3D avatar platform",
@@ -267,6 +281,8 @@
     },
     {
       "id": "icp-savior",
+      "category": "Web3",
+      "tags": ["3D Web Game", "Internet Computer", "Gamified Learning"],
       "thumbnail": "./icp-savior/img6.webp",
       "title": "ICP Savior",
       "shortDescription": "Gamified blockchain learning",
@@ -310,6 +326,8 @@
     },
     {
       "id": "obsidian-tears",
+      "category": "Web3",
+      "tags": ["2D RPG", "Internet Computer", "Optimization"],
       "thumbnail": "./obsidian-tears/thumbnail.webp",
       "title": "Obsidian Tears",
       "shortDescription": "Web3 fantasy RPG adventure",
@@ -346,6 +364,8 @@
     },
     {
       "id": "carmania",
+      "category": "Web3",
+      "tags": ["3D Racing", "NFT Customization", "Internet Computer"],
       "thumbnail": "./carmania/img1.webp",
       "title": "Carmania",
       "shortDescription": "Web3 racing with NFT-customized cars",
@@ -389,6 +409,8 @@
     },
     {
       "id": "skate-life",
+      "category": "Games",
+      "tags": ["Unity", "Mobile", "Crafting & Combos"],
       "thumbnail": "./skate-life/img1.webp",
       "title": "Skate Life",
       "shortDescription": "Loot-driven skateboarding game",
@@ -433,6 +455,8 @@
     },
     {
       "id": "bmx-game",
+      "category": "Games",
+      "tags": ["2.5D Physics", "Ragdoll", "Customization"],
       "thumbnail": "./bmx-game/img5.webp",
       "title": "BMX Game",
       "shortDescription": "Side-Scroller BMX Prototype",
@@ -470,6 +494,8 @@
     },
     {
       "id": "battleflare",
+      "category": "Games",
+      "tags": ["RPG Fighting", "Mobile 60 FPS", "Skill Tree"],
       "thumbnail": "./battleflare/thumbnail.webp",
       "title": "Battleflare",
       "shortDescription": "A fast-paced RPG Fighting Game",
@@ -514,6 +540,8 @@
     },
     {
       "id": "tk-parkour",
+      "category": "Games",
+      "tags": ["Unity", "Photon MMO", "Open World"],
       "thumbnail": "./tk-parkour/thumbnail.webp",
       "title": "Parkour MMO",
       "shortDescription": "Real-time multiplayer parkour game",
@@ -551,6 +579,8 @@
     },
     {
       "id": "mech-battles",
+      "category": "Games",
+      "tags": ["Multiplayer", "Mech Combat", "Game Theater"],
       "thumbnail": "./mech-battles/thumbnail.webp",
       "title": "Mech Battles",
       "shortDescription": "Immersive gaming experience",
@@ -565,6 +595,8 @@
     },
     {
       "id": "spate",
+      "category": "Games",
+      "tags": ["Steam Release", "Solo Programmer", "Narrative"],
       "thumbnail": "./spate/thumbnail.webp",
       "title": "Spate",
       "shortDescription": "A surreal emotional journey",
@@ -609,6 +641,8 @@
     },
     {
       "id": "magic-crystals",
+      "category": "Games",
+      "tags": ["3D Physics", "Mobile", "Hypercasual"],
       "thumbnail": "./magic-crystals/thumbnail.webp",
       "title": "Magic Crystals",
       "shortDescription": "Physics-driven 3D merging game",
@@ -640,6 +674,8 @@
     },
     {
       "id": "gun-man-run",
+      "category": "Games",
+      "tags": ["Mobile", "Runner-Shooter", "Weapon Merge"],
       "thumbnail": "./gun-man-run/thumbnail.webp",
       "title": "Gun Man Run",
       "shortDescription": "Hypercasual runner-shooter game",
@@ -683,6 +719,8 @@
     },
     {
       "id": "snowplow",
+      "category": "Games",
+      "tags": ["3D Mobile", "Hypercasual", "Upgrades"],
       "thumbnail": "./snowplow/img4.webp",
       "title": "Snowplow",
       "shortDescription": "Clear the path, save the day!",
@@ -718,6 +756,8 @@
     },
     {
       "id": "trench-rush",
+      "category": "Games",
+      "tags": ["Mobile Action", "Hypercasual", "Level Progression"],
       "thumbnail": "./trench-rush/img6.webp",
       "title": "Trench Rush",
       "shortDescription": "Clear the trenches, destroy enemy base!",
